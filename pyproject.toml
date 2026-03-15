@@ -1,0 +1,11 @@
+[project]
+name = "venom"
+version = "0.1.0"
+dependencies = [
+    "typer",
+    "pydantic",
+    "psutil"
+]
+
+[project.scripts]
+venom = "venom.cli:app"
